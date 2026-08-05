@@ -1,9 +1,3 @@
----
-dg-home: false
-dg-publish: true
-aliases:
----
-
 Humans are widespread across the world, with many cultures, traditions, and customs. They are known for their adaptability, resourcefulness, and resilience, able to survive harsh climates and dangerous lands. Ambition and necessity often drive them, whether to carve out a livelihood, seek fortune, or uncover what lies beneath the ruins. 
 
 Traits
