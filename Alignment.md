@@ -1,8 +1,3 @@
----
-dg-home: false
-dg-publish: true
-aliases:
----
 - **Lawful**: Follows rules, traditions, or orders.
 - **Chaotic**: Values freedom and personal choice over rules.
 - **Neutral**: Neither strongly follows nor rejects either side.
