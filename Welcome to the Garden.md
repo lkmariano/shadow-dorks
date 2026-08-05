@@ -1,10 +1,3 @@
----
-dg-home: true
-dg-publish: true
-aliases:
----
-
-
 Character Generation
 [[Character Creation Rules]]
 [[Tome of Ancestry|Ancestries]]
